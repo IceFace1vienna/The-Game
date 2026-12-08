@@ -326,15 +326,13 @@ body {
     display: flex;
 }
 
-.password-label {
-    margin: 0;
+/* BILD STATT LOSUNGSWORT */
 
-    font-family: var(--font-text);
-    font-size: 14px;
-    font-weight: 500;
-    letter-spacing: 3px;
-
-    color: var(--gold-light);
+.password-image {
+    display: block;
+    width: min(220px, 70%);
+    height: auto;
+    margin: 0 auto;
 }
 
 .password-input-wrapper {
@@ -776,11 +774,15 @@ h1 {
             THE GAME
         </div>
 
-        <!-- LOSUNGSWORT -->
+        <!-- BILD UND LOSUNGSWORT-EINGABE -->
 
         <div class="password-area" id="passwordArea">
 
-            <p class="password-label">LOSUNGSWORT</p>
+            <img
+                src="geheimnis.png"
+                alt="Geheimnis"
+                class="password-image"
+            >
 
             <div class="password-input-wrapper" id="passwordWrapper">
 
